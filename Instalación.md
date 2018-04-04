@@ -1,9 +1,11 @@
 ## Instalación de la biblioteca
 
-1. Vaya al menú de Sketch, en incluir biblioteca, Administración de Bibliotecas
+* Vaya al menú de Sketch, en incluir biblioteca, Administración de Bibliotecas
 
-![Administrador de Bibliotecas](/images/LibMan.png)
+![Administrador de Bibliotecas](https://github.com/jorgemvc/S4ALib/blob/master/images/LibMan.png)
 
-1. En el campo de búsqueda digite S4A y luego pulse el botón de instalar
+* En el campo de búsqueda digite S4A y luego pulse el botón de instalar
 
-![S4ALib](/images/S4ALib.png)
+![S4ALib](https://github.com/jorgemvc/S4ALib/blob/master/images/S4ALib.png)
+
+Con estos dos pasos ya se tiene instalada la biblioteca en el IDE de Arduino.
